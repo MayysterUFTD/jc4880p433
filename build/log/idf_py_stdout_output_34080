@@ -1,0 +1,93 @@
+Command: cmake -G Ninja -B C:\Users\root\Desktop\SRC\jc4880p433\build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Users\root\.espressif\python_env\idf6.0_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DIDF_TARGET=esp32p4 -DCCACHE_ENABLE=False C:\Users\root\Desktop\SRC\jc4880p433
+-- Found Git: C:/Program Files/Git/cmd/git.exe (found version "2.49.0.windows.1")
+-- Component directory C:/Users/root/esp/v6.0/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/Users/root/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Users/root/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Users/root/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/riscv32-esp-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git describe returned 'fatal: bad revision 'HEAD''
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32p4
+NOTICE: Updating lock file at C:\Users\root\Desktop\SRC\jc4880p433\dependencies.lock
+NOTICE: Processing 19 dependencies:
+NOTICE: [1/19] espressif/button (4.1.5)
+NOTICE: [2/19] espressif/cmake_utilities (0.5.3)
+NOTICE: [3/19] espressif/esp-dsp (1.7.0)
+NOTICE: [4/19] espressif/esp_bsp_generic (3.0.2)
+NOTICE: [5/19] espressif/esp_h264 (1.2.0~1)
+NOTICE: [6/19] espressif/esp_lcd_gc9a01 (2.0.4)
+NOTICE: [7/19] espressif/esp_lcd_ili9341 (2.0.2)
+NOTICE: [8/19] espressif/esp_lcd_st7701 (1.1.5)
+NOTICE: [9/19] espressif/esp_lcd_touch (1.2.1)
+NOTICE: [10/19] espressif/esp_lcd_touch_cst816s (1.1.1)
+NOTICE: [11/19] espressif/esp_lcd_touch_ft5x06 (1.1.0)
+NOTICE: [12/19] espressif/esp_lcd_touch_gt1151 (1.1.0)
+NOTICE: [13/19] espressif/esp_lcd_touch_gt911 (1.2.0~1)
+NOTICE: [14/19] espressif/esp_lcd_touch_tt21100 (1.2.0)
+NOTICE: [15/19] espressif/esp_lvgl_port (2.7.0)
+NOTICE: [16/19] espressif/led_indicator (2.0.2)
+NOTICE: [17/19] espressif/led_strip (3.0.2)
+NOTICE: [18/19] lvgl/lvgl (9.2.2)
+NOTICE: [19/19] idf (6.0.0)
+-- CONFIG_ESP32P4_REV_MIN_FULL not defined, using default version
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file C:/Users/root/Desktop/SRC/jc4880p433/sdkconfig
+Loading defaults file C:/Users/root/Desktop/SRC/jc4880p433/sdkconfig.defaults...
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/riscv/ld/rom.api.ld
+-- App "lvgl_demo_v9" version: 1
+-- Found Python3: C:/Users/root/.espressif/python_env/idf6.0_py3.11_env/Scripts/python.exe (found version "3.11.2") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_wdt/esp32p4/rom.wdt.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_system/ld/esp32p4/memory.ld.in
+--   -> Preprocessing .in script: C:/Users/root/esp/v6.0/esp-idf/components/esp_system/ld/esp32p4/memory.ld.in
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_system/ld/esp32p4/sections.rev3.ld.in
+--   -> Preprocessing .in script: C:/Users/root/esp/v6.0/esp-idf/components/esp_system/ld/esp32p4/sections.rev3.ld.in
+--   -> Applying ldgen processing: C:/Users/root/Desktop/SRC/jc4880p433/build/esp-idf/esp_system/ld/sections.rev3.ld.in
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_rom/esp32p4/ld/esp32p4.rom.eco5.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_rom/esp32p4/ld/esp32p4.rom.api.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_rom/esp32p4/ld/esp32p4.rom.eco5.rvfp.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_rom/esp32p4/ld/esp32p4.rom.systimer.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_rom/esp32p4/ld/esp32p4.rom.version.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/esp_rom/esp32p4/ld/esp32p4.rom.eco5.libc.ld
+-- Adding linker script C:/Users/root/esp/v6.0/esp-idf/components/soc/esp32p4/ld/esp32p4.peripherals.ld
+-- ESP_LCD_ST7701: 1.1.5
+-- BUTTON: 4.1.5
+-- ESP_LCD_GC9A01: 2.0.4
+-- LVGL version: 9.2.2
+-- LED_INDICATOR: 2.0.2
+-- ESP_LCD_ILI9341: 2.0.2
+-- Component idf::esp_trace will be linked with -Wl,--whole-archive
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_blockdev esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_i3c esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sd_intf esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ana_cmpr esp_hal_ana_conv esp_hal_cam esp_hal_dma esp_hal_gpio esp_hal_i2c esp_hal_i2s esp_hal_lcd esp_hal_mcpwm esp_hal_mspi esp_hal_parlio esp_hal_pcnt esp_hal_timg esp_hal_touch_sens esp_hal_twai esp_hal_usb esp_hal_wdt esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_libc esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_trace esp_usb_cdc_rom_console esp_wifi espcoredump espressif__button espressif__cmake_utilities espressif__esp-dsp espressif__esp_bsp_generic espressif__esp_h264 espressif__esp_lcd_gc9a01 espressif__esp_lcd_ili9341 espressif__esp_lcd_st7701 espressif__esp_lcd_touch espressif__esp_lcd_touch_cst816s espressif__esp_lcd_touch_ft5x06 espressif__esp_lcd_touch_gt1151 espressif__esp_lcd_touch_gt911 espressif__esp_lcd_touch_tt21100 espressif__esp_lvgl_port espressif__led_indicator espressif__led_strip esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 log lvgl__lvgl lwip main mbedtls nvs_flash nvs_sec_provider openthread partition_table protobuf-c protocomm pthread riscv rt sdmmc soc spi_flash spiffs tcp_transport ulp unity vfs wear_levelling wpa_supplicant
+-- Component paths: C:/Users/root/esp/v6.0/esp-idf/components/app_trace C:/Users/root/esp/v6.0/esp-idf/components/app_update C:/Users/root/esp/v6.0/esp-idf/components/bootloader C:/Users/root/esp/v6.0/esp-idf/components/bootloader_support C:/Users/root/esp/v6.0/esp-idf/components/bt C:/Users/root/esp/v6.0/esp-idf/components/cmock C:/Users/root/esp/v6.0/esp-idf/components/console C:/Users/root/esp/v6.0/esp-idf/components/cxx C:/Users/root/esp/v6.0/esp-idf/components/driver C:/Users/root/esp/v6.0/esp-idf/components/efuse C:/Users/root/esp/v6.0/esp-idf/components/esp-tls C:/Users/root/esp/v6.0/esp-idf/components/esp_adc C:/Users/root/esp/v6.0/esp-idf/components/esp_app_format C:/Users/root/esp/v6.0/esp-idf/components/esp_blockdev C:/Users/root/esp/v6.0/esp-idf/components/esp_bootloader_format C:/Users/root/esp/v6.0/esp-idf/components/esp_coex C:/Users/root/esp/v6.0/esp-idf/components/esp_common C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_ana_cmpr C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_bitscrambler C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_cam C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_dac C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_gpio C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_gptimer C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_i2c C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_i2s C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_i3c C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_isp C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_jpeg C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_ledc C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_mcpwm C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_parlio C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_pcnt C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_ppa C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_rmt C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_sd_intf C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_sdio C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_sdm C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_sdmmc C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_sdspi C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_spi C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_touch_sens C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_tsens C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_twai C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_uart C:/Users/root/esp/v6.0/esp-idf/components/esp_driver_usb_serial_jtag C:/Users/root/esp/v6.0/esp-idf/components/esp_eth C:/Users/root/esp/v6.0/esp-idf/components/esp_event C:/Users/root/esp/v6.0/esp-idf/components/esp_gdbstub C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_ana_cmpr C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_ana_conv C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_cam C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_dma C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_gpio C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_i2c C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_i2s C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_lcd C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_mcpwm C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_mspi C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_parlio C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_pcnt C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_timg C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_touch_sens C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_twai C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_usb C:/Users/root/esp/v6.0/esp-idf/components/esp_hal_wdt C:/Users/root/esp/v6.0/esp-idf/components/esp_hid C:/Users/root/esp/v6.0/esp-idf/components/esp_http_client C:/Users/root/esp/v6.0/esp-idf/components/esp_http_server C:/Users/root/esp/v6.0/esp-idf/components/esp_https_ota C:/Users/root/esp/v6.0/esp-idf/components/esp_https_server C:/Users/root/esp/v6.0/esp-idf/components/esp_hw_support C:/Users/root/esp/v6.0/esp-idf/components/esp_lcd C:/Users/root/esp/v6.0/esp-idf/components/esp_libc C:/Users/root/esp/v6.0/esp-idf/components/esp_local_ctrl C:/Users/root/esp/v6.0/esp-idf/components/esp_mm C:/Users/root/esp/v6.0/esp-idf/components/esp_netif C:/Users/root/esp/v6.0/esp-idf/components/esp_netif_stack C:/Users/root/esp/v6.0/esp-idf/components/esp_partition C:/Users/root/esp/v6.0/esp-idf/components/esp_phy C:/Users/root/esp/v6.0/esp-idf/components/esp_pm C:/Users/root/esp/v6.0/esp-idf/components/esp_psram C:/Users/root/esp/v6.0/esp-idf/components/esp_ringbuf C:/Users/root/esp/v6.0/esp-idf/components/esp_rom C:/Users/root/esp/v6.0/esp-idf/components/esp_security C:/Users/root/esp/v6.0/esp-idf/components/esp_stdio C:/Users/root/esp/v6.0/esp-idf/components/esp_system C:/Users/root/esp/v6.0/esp-idf/components/esp_timer C:/Users/root/esp/v6.0/esp-idf/components/esp_trace C:/Users/root/esp/v6.0/esp-idf/components/esp_usb_cdc_rom_console C:/Users/root/esp/v6.0/esp-idf/components/esp_wifi C:/Users/root/esp/v6.0/esp-idf/components/espcoredump C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__button C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__cmake_utilities C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp-dsp C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_bsp_generic C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_h264 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_gc9a01 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_ili9341 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_st7701 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_touch C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_touch_cst816s C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_touch_ft5x06 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_touch_gt1151 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_touch_gt911 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lcd_touch_tt21100 C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__esp_lvgl_port C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__led_indicator C:/Users/root/Desktop/SRC/jc4880p433/managed_components/espressif__led_strip C:/Users/root/esp/v6.0/esp-idf/components/esptool_py C:/Users/root/esp/v6.0/esp-idf/components/fatfs C:/Users/root/esp/v6.0/esp-idf/components/freertos C:/Users/root/esp/v6.0/esp-idf/components/hal C:/Users/root/esp/v6.0/esp-idf/components/heap C:/Users/root/esp/v6.0/esp-idf/components/http_parser C:/Users/root/esp/v6.0/esp-idf/components/idf_test C:/Users/root/esp/v6.0/esp-idf/components/ieee802154 C:/Users/root/esp/v6.0/esp-idf/components/log C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl C:/Users/root/esp/v6.0/esp-idf/components/lwip C:/Users/root/Desktop/SRC/jc4880p433/main C:/Users/root/esp/v6.0/esp-idf/components/mbedtls C:/Users/root/esp/v6.0/esp-idf/components/nvs_flash C:/Users/root/esp/v6.0/esp-idf/components/nvs_sec_provider C:/Users/root/esp/v6.0/esp-idf/components/openthread C:/Users/root/esp/v6.0/esp-idf/components/partition_table C:/Users/root/esp/v6.0/esp-idf/components/protobuf-c C:/Users/root/esp/v6.0/esp-idf/components/protocomm C:/Users/root/esp/v6.0/esp-idf/components/pthread C:/Users/root/esp/v6.0/esp-idf/components/riscv C:/Users/root/esp/v6.0/esp-idf/components/rt C:/Users/root/esp/v6.0/esp-idf/components/sdmmc C:/Users/root/esp/v6.0/esp-idf/components/soc C:/Users/root/esp/v6.0/esp-idf/components/spi_flash C:/Users/root/esp/v6.0/esp-idf/components/spiffs C:/Users/root/esp/v6.0/esp-idf/components/tcp_transport C:/Users/root/esp/v6.0/esp-idf/components/ulp C:/Users/root/esp/v6.0/esp-idf/components/unity C:/Users/root/esp/v6.0/esp-idf/components/vfs C:/Users/root/esp/v6.0/esp-idf/components/wear_levelling C:/Users/root/esp/v6.0/esp-idf/components/wpa_supplicant
+-- Configuring done (21.2s)
+-- Generating done (2.3s)
+-- Build files have been written to: C:/Users/root/Desktop/SRC/jc4880p433/build

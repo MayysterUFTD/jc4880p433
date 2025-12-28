@@ -1,0 +1,33 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${workspaceFolder}/esp-idf/**",
+        "${workspaceFolder}/components/**",
+        "${workspaceFolder}/managed_components/**",
+        "${env:IDF_PATH}/components/**",
+        "${env:IDF_PATH}/tools/**",
+        "C:/msys64/usr/include/**",
+        "C:/msys64/mingw64/include/**"
+      ],
+      "defines": [],
+      "compilerPath": "${config:idf.toolsPathWin}\\tools\\riscv32-esp-elf\\esp-15.2.0_20251204\\riscv32-esp-elf\\bin\\riscv32-esp-elf-gcc.exe",
+      "cStandard": "c11",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "gcc-x64",
+      "browse": {
+        "path": [
+          "${workspaceFolder}/**",
+          "${env:IDF_PATH}/components/**",
+          "${workspaceFolder}/managed_components/**",
+          "C:/msys64/usr/include/**",
+          "C:/msys64/mingw64/include/**"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

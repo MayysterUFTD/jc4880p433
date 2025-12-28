@@ -1,0 +1,20 @@
+{
+  "idf.portWin": "COM25",
+  "idf.espIdfPathWin": "C:\\Users\\root\\esp\\v6.0\\esp-idf",
+  "idf.toolsPathWin": "C:\\Users\\root\\.espressif",
+  "idf.pythonInstallPath": "C:\\Users\\root\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.flashType": "UART",
+  "idf.openOcdConfigs": [
+    "board/esp32p4-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "OPENOCD_USB_ADAPTER_LOCATION": "3-2",
+    "IDF_TARGET": "esp32p4"
+  },
+  "clangd.path": "C:\\Users\\root\\.espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\root\\Desktop\\SRC\\jc4880p433\\build"
+  ]
+}

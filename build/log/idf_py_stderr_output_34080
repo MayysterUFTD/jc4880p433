@@ -1,0 +1,1648 @@
+Command: cmake -G Ninja -B C:\Users\root\Desktop\SRC\jc4880p433\build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Users\root\.espressif\python_env\idf6.0_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DIDF_TARGET=esp32p4 -DCCACHE_ENABLE=False C:\Users\root\Desktop\SRC\jc4880p433
+CMake Deprecation Warning at CMakeLists.txt:3 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+Configuration Report                                                           
++-----------------------------------------------------------------------------+
+|  Parser Version: 1                                                          |
+|  Verbosity: default                                                         |
+|  Defaults policy: sdkconfig                                                 |
+|  Status: Finished with notifications                                        |
+|                                                                             |
+| Multiple Symbol/Choice Definitions                                          |
+| +-------------------------------------------------------------------------+ |
+| | Multiple definitions will have higher severity in the future. Please,   | |
+| | visit                                                                   | |
+| | https://docs.espressif.com/projects/esp-idf-kconfig/en/latest/kconfiglů | |
+| | for more information.                                                   | |
+| | ENV_MAX_LEDS                                                            | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| | ENV_GPIO_RANGE_MIN                                                      | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| | ENV_GPIO_RANGE_MAX                                                      | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| | ENV_GPIO_IN_RANGE_MAX                                                   | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| | ENV_GPIO_OUT_RANGE_MAX                                                  | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| |         C:\Users\root\Desktop\SRC\jc4880p433\managed_components\espresů | |
+| +-------------------------------------------------------------------------+ |
+| Disabled Symbols/Choices With User-Set Value                                |
+| +-------------------------------------------------------------------------+ |
+| | * IDF_TARGET (defined at C:/Users/root/esp/v6.0/esp-idf/Kconfig:68)     | |
+| | with user-set value esp32p4 from                                        | |
+| | C:\Users\root\AppData\Local\Temp\kconfgen_tmpcghitkqm                   | |
+| +-------------------------------------------------------------------------+ |
++-----------------------------------------------------------------------------+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/img_benchmark_avatar.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/img_benchmark_cogwheel_alpha256.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/img_benchmark_cogwheel_argb.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/img_benchmark_cogwheel_indexed16.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/img_benchmark_cogwheel_rgb.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/lv_font_benchmark_montserrat_12_compr_az.c.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/lv_font_benchmark_montserrat_16_compr_az.c.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/assets/lv_font_benchmark_montserrat_28_compr_az.c.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/benchmark/lv_demo_benchmark.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/flex_layout/lv_demo_flex_layout_ctrl_pad.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/flex_layout/lv_demo_flex_layout_flex_loader.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/flex_layout/lv_demo_flex_layout_main.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/flex_layout/lv_demo_flex_layout_view.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/flex_layout/lv_demo_flex_layout_view_child_node.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/flex_layout/lv_demo_flex_layout_view_ctrl_pad.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/keypad_encoder/lv_demo_keypad_encoder.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/lv_demos.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_1.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_10.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_11.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_12.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_13.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_14.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_15.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_16.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_17.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_18.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_19.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_2.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_22.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_25.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_3.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_4.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_5.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_6.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_7.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_8.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/avatars/img_multilang_avatar_9.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_artist_palette.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_books.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_camera_with_flash.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_cat_face.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_deciduous_tree.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_dog_face.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_earth_globe_europe_africa.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_flexed_biceps.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_movie_camera.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_red_heart.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_rocket.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/emojis/img_emoji_soccer_ball.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/fonts/font_multilang_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/fonts/font_multilang_small.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/assets/img_multilang_like.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/multilang/lv_demo_multilang.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_corner_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_list_pause.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_list_pause_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_list_play.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_list_play_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_loop.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_loop_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_next.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_next_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_pause.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_pause_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_play.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_play_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_prev.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_prev_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_rnd.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_btn_rnd_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_corner_left.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_corner_left_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_corner_right.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_corner_right_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_cover_1.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_cover_1_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_cover_2.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_cover_2_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_cover_3.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_cover_3_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_1.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_1_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_2.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_2_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_3.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_3_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_4.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_icon_4_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_list_border.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_list_border_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_logo.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_slider_knob.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_slider_knob_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_wave_bottom.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_wave_bottom_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_wave_top.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/assets/img_lv_demo_music_wave_top_large.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/lv_demo_music.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/lv_demo_music_list.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/music/lv_demo_music_main.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_arc_bg.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_lvgl_logo_argb8888.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_lvgl_logo_i1.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_lvgl_logo_l8.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_lvgl_logo_rgb565.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_lvgl_logo_rgb888.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/assets/img_render_lvgl_logo_xrgb8888.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/render/lv_demo_render.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/scroll/lv_demo_scroll.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/stress/lv_demo_stress.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/transform/assets/img_transform_avatar_15.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/transform/lv_demo_transform.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/vector_graphic/assets/img_demo_vector_avatar.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/vector_graphic/lv_demo_vector_graphic.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/widgets/assets/img_clothes.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/widgets/assets/img_demo_widgets_avatar.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/widgets/assets/img_demo_widgets_needle.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/widgets/assets/img_lvgl_logo.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:57 (message):
+  Source file
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos/widgets/lv_demo_widgets.c'
+  belongs to component lvgl__lvgl but is being built by component main.  It
+  is recommended to build source files by defining component dependencies for
+  main via using idf_component_register(REQUIRES lvgl__lvgl) or
+  idf_component_register(PRIV_REQUIRES lvgl__lvgl) in the CMakeLists.txt of
+  main.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:129 (__component_validation_check_sources)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
+CMake Warning at C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:86 (message):
+  Include directory
+  'C:/Users/root/Desktop/SRC/jc4880p433/managed_components/lvgl__lvgl/demos'
+  belongs to component lvgl__lvgl but is being used by component main.  It is
+  recommended to define the component dependency for 'main' on the component
+  lvgl__lvgl, i.e.  'idf_component_register(...  REQUIRES lvgl__lvgl)' in the
+  CMakeLists.txt of main, and specify the included directory as
+  idf_component_register(...  INCLUDE_DIRS <dir relative to component>) in
+  the CMakeLists.txt of component lvgl__lvgl.
+Call Stack (most recent call first):
+  C:/Users/root/esp/v6.0/esp-idf/tools/cmake/component_validation.cmake:130 (__component_validation_check_include_dirs)
+  C:/Users/root/esp/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+
